@@ -22,6 +22,7 @@ Entry-level SOC Analyst (Tier 1), then detection engineering / cloud / AI securi
 | 3 | Nov 18 | Wireshark setup and first capture | day01-wireshark.md |
 | 4 | Nov 19 | Windows event logs (4625, 4624) | day02-windows-event-logs.md |
 |   | Nov 19 | Process creation (4688) and Sysmon | day03-process-creation-and-sysmon.md |
+| 5 | Nov 28 | Day 4 mini-lab (PCAP investigation) | Day04-mini-lab-pcap-investigation.md |
 
 
 ## Tools
