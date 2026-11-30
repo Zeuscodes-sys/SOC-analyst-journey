@@ -1,4 +1,4 @@
-# Day 3 Mini-Lab: Investigating a Public PCAP
+# Day 5 Mini-Lab: Investigating a Public PCAP
 
 Date: Nov 29, 2026
 
